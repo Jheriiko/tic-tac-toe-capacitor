@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//storage/emulated/0/Download/**)",
+      "Bash(pkg install:*)",
+      "Bash(pip install flask)",
+      "Bash(bash:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
